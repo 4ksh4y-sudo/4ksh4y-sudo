@@ -38,7 +38,6 @@ I'm continuously exploring the world of information security, learning how appli
 ### Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -69,7 +68,7 @@ I'm continuously exploring the world of information security, learning how appli
 | PortSwigger Web Security Academy | **64 Labs** |
 | TryHackMe | **17 Labs** |
 | CTF Challenges | **Participated** |
-| Offenso Certified Security Professional | **Course Completed** |
+| Offenso Certified Security Professional | **Pursuing** |
 
 </div>
 
@@ -89,27 +88,11 @@ I'm continuously exploring the world of information security, learning how appli
 
 ### Featured Projects
 
-**01. Argus-IN — OSINT Investigation Toolkit**
-
-A command-line OSINT toolkit concept focused on information gathering, investigation workflows and relationship analysis.
-
-**02. REX — Firmware Security Research Toolkit**
-
-A firmware and binary analysis project concept focused on comparing firmware versions, identifying changes and supporting vulnerability research.
-
-**03. Network Security Scanner**
-
-A Python-based security analysis project exploring network reconnaissance, exposed services, port scanning and firewall configuration analysis.
-
-**04. Fsend-Py — File Transfer Utility**
-
-A Python implementation of a file-transfer tool with features such as chunked transfers, resumability and configuration support.
-
-**05. Smart City Management System**
+**01. Smart City Management System**
 
 A Django-based management platform integrating citizen complaints, waste management and predictive waste disposal analysis.
 
-**06. Restaurant POS System**
+**02. Restaurant POS System**
 
 A PHP and MySQL-based restaurant point-of-sale application featuring order management, payments and administrative dashboards.
 
